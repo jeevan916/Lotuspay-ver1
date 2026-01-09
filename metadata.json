@@ -1,0 +1,7 @@
+{
+  "name": "LotusPay VER 1",
+  "description": "Advanced onboarding for LotusPay. Features Mandate creation, Real-time EMI calculation, and Schedule generation using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
